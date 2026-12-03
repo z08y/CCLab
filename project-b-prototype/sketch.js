@@ -205,4 +205,4 @@ class Newtrace {
 //change font
 //shuffle positiion
 //white canvas reappearing
-//sound at first?
+//sound at first
