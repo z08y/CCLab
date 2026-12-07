@@ -48,8 +48,6 @@ function draw() {
         x = 30;
         y += lineHeight;
       }
-      //text(typed, x, y);
-
       text(typed, x, y + shakeY);
       x += w;
     }
