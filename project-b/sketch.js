@@ -53,21 +53,24 @@ function draw() {
       text(typed, x, y + shakeY);
       x += w;
     }
-
     //1.2 fake type cursor
     let opacity = 255 * sin(frameCount * 0.085);
     fill(240, opacity);
     noStroke();
     rect(x + 8, y - 55, 3, 60);
 
-    //1.3 fake two cursors
-    let opacity1 = 255 * sin(frameCount * 0.05);
-    fill(240, opacity1);
-    //textSize(20);
-    text(('↵'), mouseX, mouseY);
-    let opacity2 = 255 * cos(frameCount * 0.05);
-    fill(240, opacity2);
-    text(('⌫'), mouseX, mouseY);
+
+    if (typedText.length > 20) {
+
+      //1.3 fake two cursors
+      let opacity1 = 255 * sin(frameCount * 0.05);
+      fill(240, opacity1);
+      //textSize(20);
+      text(('↵'), mouseX, mouseY);
+      let opacity2 = 255 * cos(frameCount * 0.05);
+      fill(240, opacity2);
+      text(('⌫'), mouseX, mouseY);
+    }
   }
 
   //hold backspace n see part of the original
