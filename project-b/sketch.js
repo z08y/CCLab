@@ -27,7 +27,7 @@ function draw() {
 
   // 1.fake cursor
   if (showCursor) {
-    background(0);
+    background(240);
 
     // 1.1 my own text renderer
     let lineHeight = textAscent(typedText) + textDescent(typedText) + 10;
@@ -40,7 +40,7 @@ function draw() {
     if (fade) {
       topacity -= 3;
     }
-    fill(240, topacity);
+    fill(0, topacity);
     for (let i = 0; i < typedText.length; i++) {
       let typed = displayText[i];
       let w = textWidth(typed) + 3;
@@ -53,7 +53,7 @@ function draw() {
     }
     //1.2 fake type cursor
     let opacity = 255 * sin(frameCount * 0.085);
-    fill(240, opacity);
+    fill(0, opacity);
     noStroke();
     rect(x + 8, y - 55, 3, 60);
 
@@ -62,11 +62,11 @@ function draw() {
 
       //1.3 fake two cursors
       let opacity1 = 255 * sin(frameCount * 0.05);
-      fill(240, opacity1);
+      fill(0, opacity1);
       //textSize(20);
       text(('↵'), mouseX, mouseY);
       let opacity2 = 255 * cos(frameCount * 0.05);
-      fill(240, opacity2);
+      fill(0, opacity2);
       text(('⌫'), mouseX, mouseY);
     }
   }
@@ -235,7 +235,7 @@ class Pretrace {
     this.h = this.h + plus;
     let opacity = random([0, 255]);
     noStroke();
-    fill(0, opacity);
+    fill(240, opacity);
     rect(this.x, this.y, this.w, this.h);
   }
 }
@@ -247,7 +247,7 @@ class Particle {
     this.y = y;
     this.ySpeed = random(2.8, 4.5);
     this.opacity = 255;
-    this.color = color(240);
+    this.color = color(0);
     //melt sound effect
     this.osc = new p5.Oscillator("triangle");
     this.oscFreqValue = 400;
@@ -286,7 +286,7 @@ class Trace {
     this.targetH = windowHeight;
     this.speed = random(0.005, 0.01);
     this.opacity = 255;
-    this.color = 0;
+    this.color = 240;
     //melt sound effect
     this.osc = new p5.Oscillator("triangle");
     this.oscFreqValue = 400;
