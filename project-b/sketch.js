@@ -305,7 +305,8 @@ class Trace {
     this.osc.amp(this.oscAmpValue, 0.03);
   }
   return() {
-    this.h = max(this.h - 5, 0);
+    this.h -= 5;
+    if (this.h < 0) this.h = 0;
 
   }
   display() {
