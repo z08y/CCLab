@@ -311,8 +311,6 @@ class Trace {
   }
   display() {
     noStroke();
-    //strokeWeight(5);
-    //stroke(200)
     fill(this.color);
     rect(this.x, this.y, this.w, this.h);
   }
