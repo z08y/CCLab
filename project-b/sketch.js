@@ -140,7 +140,7 @@ function keyTyped() {
 
     let plus = constrain(typedText.length * 0.02, 0, 1.5);
     speech.setPitch(0.5 + plus);
-    speech.setRate(1.0 + plus);
+    speech.setRate(0.5 + plus);
     speech.setVolume(0.1 + plus);
     speech.speak(typedText);
 
