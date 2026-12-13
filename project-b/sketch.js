@@ -117,9 +117,12 @@ function draw() {
   }
 
   //final stage
+  let done = true;
   for (let i = 0; i < traces.length; i++) {
     if (traces[i].h >= windowHeight - 1 && done) {
       reset();
+    } else {
+      done = false;
     }
   }
 
