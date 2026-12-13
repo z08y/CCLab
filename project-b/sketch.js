@@ -219,7 +219,7 @@ function reset() {
   showCursor = true;
   fade = false;
   topacity = 255;
-  background(0);
+
 }
 
 //glitch when typing
